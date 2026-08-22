@@ -1,0 +1,11 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+tests/example.spec.ts 
+tests/example1.spec.ts 
+tests/booker1.spec.ts
