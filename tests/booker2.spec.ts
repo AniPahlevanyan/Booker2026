@@ -259,6 +259,7 @@ test.describe('API restful-booker with fixtures', () => {
   });
 
   test('Booking - DeleteBooking', { tag: ['@delete'], }, async ({ request, token, bookingid }) => {
+      // Restful Booker returns 201 for a successful delete, not 200 or 204
     const response = await request.delete(`${BASE_URL}/booking/${bookingid}`, {
       headers: {
         'Content-Type': 'application/json',
