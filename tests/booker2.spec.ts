@@ -1,6 +1,7 @@
 import { test, expect, BASE_URL } from './fixtures';
 
 test.describe('API restful-booker with fixtures', () => {
+    // Restful Booker returns 201 for ping, not 200 — asserted per the API's actual behaviour
   test('Ping', {tag: ['@ping'],}, async ({ request }) => {
     const response = await request.get(`${BASE_URL}/ping`);
     expect(response.ok()).toBeTruthy();
